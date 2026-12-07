@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "OCR",
-            targets: ["OCRStage"]),
+            targets: ["OCR"]),
     ],
     targets: [
         .binaryTarget(
-            name: "OCRStage",
-            url: "https://pods.regulaforensics.com/Stage/OCRStage/9.11.22063/DocumentReaderCoreStage_ocrandmrz_9.11.22063.zip",
-            checksum: "d33bfc21684f3de528d31bfd0a7a417b9d14df0d075c4a51f7b12d6d23955011"),
+            name: "OCR",
+            url: "https://pods.regulaforensics.com/OCR/9.11.22084/DocumentReaderCore_ocrandmrz_9.11.22084.zip",
+            checksum: "56049e84cfec7a10d23116658dca6d64ce958934cc0dfd5af2fc359d9341c26b"),
     ]
 )
