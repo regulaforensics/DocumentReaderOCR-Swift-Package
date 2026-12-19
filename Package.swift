@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OCRStage",
-            url: "https://pods.regulaforensics.com/Stage/OCRStage/9.12.22249/DocumentReaderCoreStage_ocrandmrz_9.12.22249.zip",
-            checksum: "8f742069e45a0fffba091318d6052db2634d166c35dadcbc2e64f235350b4949"),
+            url: "https://pods.regulaforensics.com/Stage/OCRStage/9.12.22272/DocumentReaderCoreStage_ocrandmrz_9.12.22272.zip",
+            checksum: "f4288d7d8d97bdc0947a1e4a17e358b12266f976d705f0feaf973251e9e433c0"),
     ]
 )
